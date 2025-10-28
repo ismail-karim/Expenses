@@ -1,0 +1,26 @@
+# Ignore tous les dossiers nommés "vsidx" à n’importe quel niveau
+**/vsidx/
+*.vsidx
+
+# Ignorer le dossier .vs
+**/.vs/
+
+# Build results
+**/bin/
+**/obj/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/x64/
+
+# Publish and Deployment files
+**/publish/
+*.Publish.xml
+*.pubxml
+*.azurePubxml
+
+# Optionnel : fichiers utilisateur et temporaire
+*.user
+*.suo
+*.userprefs
+*.vspscc
+*.README.md

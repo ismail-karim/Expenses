@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expences.API", "Lucca.Expences.API\Lucca.Expences.API.csproj", "{E520A562-D415-4359-87DF-B7A8DB0AF137}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expences.Application", "Lucca.Expences.Application\Lucca.Expences.Application.csproj", "{261C5AE8-8572-49DB-83A2-BC3DD4BE5810}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expences.Domain", "Lucca.Expences.Domain\Lucca.Expences.Domain.csproj", "{F4634E4D-E8B4-4F5E-8162-55A7ABE82788}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expences.Infrastructure", "Lucca.Expences.Infrastructure\Lucca.Expences.Infrastructure.csproj", "{35D4CFB5-751D-49A4-A6BC-8CDF77AB3951}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{0AD0E9EE-BF1C-4988-99DE-FE5F8E551534}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expenses.Infrastructure.Tests", "Lucca.Expenses.Infrastructure.Tests\Lucca.Expenses.Infrastructure.Tests.csproj", "{03BEA488-6D27-467D-84A9-3A154128CB51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lucca.Expenses.TestDate", "Lucca.Expenses.TestDate\Lucca.Expenses.TestDate.csproj", "{22453788-B410-4C19-92B6-0B159A60C599}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E520A562-D415-4359-87DF-B7A8DB0AF137}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E520A562-D415-4359-87DF-B7A8DB0AF137}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E520A562-D415-4359-87DF-B7A8DB0AF137}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E520A562-D415-4359-87DF-B7A8DB0AF137}.Release|Any CPU.Build.0 = Release|Any CPU
+		{261C5AE8-8572-49DB-83A2-BC3DD4BE5810}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{261C5AE8-8572-49DB-83A2-BC3DD4BE5810}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{261C5AE8-8572-49DB-83A2-BC3DD4BE5810}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{261C5AE8-8572-49DB-83A2-BC3DD4BE5810}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4634E4D-E8B4-4F5E-8162-55A7ABE82788}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4634E4D-E8B4-4F5E-8162-55A7ABE82788}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4634E4D-E8B4-4F5E-8162-55A7ABE82788}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4634E4D-E8B4-4F5E-8162-55A7ABE82788}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35D4CFB5-751D-49A4-A6BC-8CDF77AB3951}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35D4CFB5-751D-49A4-A6BC-8CDF77AB3951}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35D4CFB5-751D-49A4-A6BC-8CDF77AB3951}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35D4CFB5-751D-49A4-A6BC-8CDF77AB3951}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03BEA488-6D27-467D-84A9-3A154128CB51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03BEA488-6D27-467D-84A9-3A154128CB51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03BEA488-6D27-467D-84A9-3A154128CB51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03BEA488-6D27-467D-84A9-3A154128CB51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22453788-B410-4C19-92B6-0B159A60C599}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22453788-B410-4C19-92B6-0B159A60C599}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22453788-B410-4C19-92B6-0B159A60C599}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22453788-B410-4C19-92B6-0B159A60C599}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{03BEA488-6D27-467D-84A9-3A154128CB51} = {0AD0E9EE-BF1C-4988-99DE-FE5F8E551534}
+		{22453788-B410-4C19-92B6-0B159A60C599} = {0AD0E9EE-BF1C-4988-99DE-FE5F8E551534}
+	EndGlobalSection
+EndGlobal
